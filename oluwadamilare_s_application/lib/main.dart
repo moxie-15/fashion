@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:oluwadamilare_s_application/presentation/virtual_wardrobe_home_screen/virtual_wardrobe_home_screen.dart';
 
 import 'core/app_export.dart';
 
@@ -17,10 +18,10 @@ class MyApp extends StatelessWidget {
     return Sizer(
       builder: (context, orientation, deviceType) {
         return MaterialApp(
-          title: 'oluwadamilare_s_application',
+          title: 'Fashion App',
           debugShowCheckedModeBanner: false,
-          initialRoute: AppRoutes.initialRoute,
-          routes: AppRoutes.routes,
+          home: VirtualWardrobeHomeScreen(),
+
           // 🚨 CRITICAL: NEVER REMOVE OR MODIFY
           builder: (context, child) {
             return MediaQuery(
